@@ -1,0 +1,12 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "ReferencedSphere" (
+        prepend references = @base_sphere.usda@</BaseSphere>
+    )
+    {
+        double3 xformOp:translate = (-2, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
