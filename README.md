@@ -13,3 +13,6 @@ QT_QPA_PLATFORM=xcb XDG_SESSION_TYPE=x11 micromamba run -n openusd usdview scene
 - Creating a USD Stage and prim hierarchy (/World)
 - Authoring multiple Sphere prims
 - Applying transforms (translate op) via the USD Python API
+=======
+# omniverse-openusd-learning
+A repository for all my tests and learning process for the NVIDIA Omniverse. 
