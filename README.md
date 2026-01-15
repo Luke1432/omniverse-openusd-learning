@@ -1,18 +1,15 @@
-# OpenUSD (NVIDIA Omniverse stack) – Hello USD
+# Omniverse + OpenUSD Learning
 
-This mini project uses NVIDIA's OpenUSD (via conda-forge `openusd`) to generate a USD scene with Python and preview it in `usdview` (Storm renderer).
+This repository contains small, hands-on experiments using **OpenUSD** (the core scene description technology used by NVIDIA Omniverse) on Linux.
 
-## Run
-1) Generate the scene:
+## Requirements
+- NVIDIA GPU + driver working (`nvidia-smi`)
+- OpenUSD tools available via micromamba:
+  - Environment name: `openusd`
+
+## Quick start
+
+Generate a simple scene:
+```bash
 micromamba run -n openusd python main.py
 
-2) View the result (X11 mode for rendering):
-QT_QPA_PLATFORM=xcb XDG_SESSION_TYPE=x11 micromamba run -n openusd usdview scene.usda
-
-## What it demonstrates
-- Creating a USD Stage and prim hierarchy (/World)
-- Authoring multiple Sphere prims
-- Applying transforms (translate op) via the USD Python API
-=======
-# omniverse-openusd-learning
-A repository for all my tests and learning process for the NVIDIA Omniverse. 
