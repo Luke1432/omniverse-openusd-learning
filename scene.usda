@@ -1,0 +1,17 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Sphere "Sphere1"
+    {
+        double radius = 1
+    }
+
+    def Sphere "Sphere2"
+    {
+        double radius = 0.5
+        double3 xformOp:translate = (2, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+
